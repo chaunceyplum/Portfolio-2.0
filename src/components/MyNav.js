@@ -61,6 +61,11 @@ const MyNav = () => {
                     </Link>
                   </Nav.Link>
                 </Nav.Item>
+                <Nav.Item>
+                  <Nav.Link href='/blog' className='text-center text-white'>
+                    Blog
+                  </Nav.Link>
+                </Nav.Item>
                 {/* <Nav.Item>
                   <Nav.Link className='text-center text-white'>
                     <Link activeClass='active' spy to='Resume'>

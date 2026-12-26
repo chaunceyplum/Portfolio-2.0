@@ -1,1 +1,5 @@
-/* /index.html 200
+/blog      https://aquamarine-sherbet-45521e.netlify.app/blog          200
+/blog/*    https://aquamarine-sherbet-45521e.netlify.app/blog/:splat   200
+/_next/*   https://aquamarine-sherbet-45521e.netlify.app/_next/:splat  200
+/icon.svg  https://aquamarine-sherbet-45521e.netlify.app/icon.svg      200
+/*         /index.html                                                 200
