@@ -21,12 +21,12 @@ const MyNav = () => {
   return (
     <div className='bgColor3'>
       <div>
-        <Navbar fixed='top' className='bgColor text-white' expand='sm'>
+        <Navbar fixed='top' className='bgColor text-white' expand='md'>
           <Container className='text-white'>
-            <Navbar.Brand className='textColor'>
+            <Navbar.Brand className='textColor navName'>
               <strong>
                 <Link spy to='Home' className='textColor'>
-                  Chaunce.dev
+                  chaunceyplummer.com
                 </Link>
                 {/* <Nav.Item>
                   <Nav.Link className='text-center text-white'>

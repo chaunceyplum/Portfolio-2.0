@@ -21,7 +21,7 @@ const Footer = () => {
         <Row>
           <Col xs={12} md={4}>
             <br />
-            <h2 className='text-center textColor'>Chaunce.dev</h2>
+            <h2 className='text-center textColor footerName'>chaunceyplummer.com</h2>
             <br />
             <br />
 
