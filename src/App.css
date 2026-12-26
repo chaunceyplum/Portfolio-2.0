@@ -24,6 +24,15 @@ p {
   color: #d18ad0 !important;
   text-decoration: none;
 }
+/* Keep the domain name on one line on small screens and in the footer column */
+.footerName {
+  font-size: clamp(1.15rem, 2.4vw, 1.9rem);
+}
+@media (max-width: 360px) {
+  .navbar .navName {
+    font-size: 1.05rem;
+  }
+}
 .bg {
   min-height: 100vh;
   background-color: #493396;

@@ -17,7 +17,7 @@ export default function ErrorPage() {
           reach is <i>{error.statusText || error.message}</i>
         </p>
         <br />
-        <Button href='https://chaunce.dev' variant='dark' className='bgColor1'>
+        <Button href='https://chaunceyplummer.com' variant='dark' className='bgColor1'>
           Link to Main Page
         </Button>
       </div>
